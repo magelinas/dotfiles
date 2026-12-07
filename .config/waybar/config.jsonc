@@ -22,6 +22,7 @@
         "network",
         "battery",
         "group/session",
+        "wireplumber#sink",
         "tray"
     ],
     "niri/workspaces": {
@@ -195,6 +196,10 @@
             "performance": "",
             "balanced": "",
             "power-saver": ""
+        },
+        "tray": {
+            "icon-size": 16,
+            "spacing": 5
         }
     }
 }

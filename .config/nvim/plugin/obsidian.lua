@@ -50,7 +50,7 @@ require("obsidian").setup(
         prefered_link_style = "wiki",
 
         picker = {
-            name = "snacks.pick",
+            name = "snacks.picker",
             note_mappings = {
                 -- Create a new note from your query.
                 new = "<C-x>",

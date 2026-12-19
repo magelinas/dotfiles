@@ -96,10 +96,6 @@
       "rev": "b19c440f58457bacf7448d7f267d474208bd9685",
       "src": "https://github.com/obsidian-nvim/obsidian.nvim"
     },
-    "oil.nvim": {
-      "rev": "b01b38ee78db96404c139f6c8f50a44be55fe66e",
-      "src": "https://github.com/stevearc/oil.nvim"
-    },
     "overseer.nvim": {
       "rev": "cee39c5d6f28285ea739c036f62a220555b09d59",
       "src": "https://github.com/stevearc/overseer.nvim"
